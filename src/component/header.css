@@ -1,0 +1,81 @@
+.header-wrapper {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 0 1rem;
+  height: 100%; /* fill header height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.menu li:hover {
+  color: #cce5ff;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.btn:hover {
+  background-color: white;
+  color: #002855;
+}
+
+.logout-btn {
+  border-color: #ff4d4d;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover state */
+.logout-btn:hover {
+  background-color: #ff4d4d;
+  color: white;
+  box-shadow: 0 0 8px #ff4d4daa; /* subtle glow */
+}
+
+/* Focus state for keyboard/select accessibility */
+.logout-btn:focus {
+  outline: none;
+  box-shadow: 0 0 12px 3px #ff4d4dcc;
+  background-color: #ff4d4d;
+  color: white;
+}
