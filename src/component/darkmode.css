@@ -55,7 +55,7 @@
 .tags-fieldset legend {
   font-weight: 600;
   padding: 0 0.5rem;
-  color: #002855;
+  color: #222;
 }
 
 .tags-container {
@@ -258,7 +258,7 @@
   color: #aad4ff;
 }
 
-.dark-mode .form-section .form-label {
+.dark-mode .form-section .form-label,.dark-mode .tags-fieldset legend {
   color: #ccc;
 }
 

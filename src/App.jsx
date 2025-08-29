@@ -3,6 +3,7 @@ import './App.css'
 import FormSection from './component/formSection'
 import ListSection from './component/listSection'
 import Header from './component/header'
+import GeolocationAPI from './component/geoLocationAPI'
 
 //This is the root component of your app, managing the main state 
 // and passing data and functions down to child components.
@@ -71,6 +72,7 @@ function App() {
           doneItems={doneItems}
           onDelete={handleDelete}
         />
+        <GeolocationAPI />
         
       </div>
     </div>

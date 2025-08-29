@@ -15,9 +15,18 @@ function Card({ title, items, onDelete, icon }) {
           {items.map((item, index) => (
             <li key={index} className="card-list-item">
               <span className="item-name">{item.itemName}</span>
+              
               <span className="item-tags">
-                Tags: {item.selectedTags && item.selectedTags.length > 0 ? item.selectedTags.join(', ') : 'No tags'}
+                Tags:{' '}
+                {item.selectedTags && item.selectedTags.length > 0 ? (
+                  item.selectedTags.map((tag, i) => (
+                    <span key={i} className="tag">{tag}</span>
+                  ))
+                ) : (
+                  'No tags'
+                )}
               </span>
+              
               <button 
                 className="delete-button" 
                 onClick={() => onDelete(index, title)} 
